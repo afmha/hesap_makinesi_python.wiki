@@ -7,10 +7,10 @@ While döngüsü True veya False olmak üzere değerler alır. True değerini al
 Bizde bu özellikten yararlanarak programımızı yazdık. 
 Hesap makinesinde bir işlem yapmak istediğiniz zaman sistem size otomatik olarak "Kaç kere kendini tekrar etsin: " sorusunu soruyor. Sizin buraya girdiğiniz değer ile sistemde yapılan işlem değeri aynı sayıya geldiği zaman while döngüsü False değeri alır ve durur. Bu aşamada programın 3. satırında yer alan While döngüsü True değerini aldığı için tekrar devreye girer.
 Örnek bir While döngüsü:
-`i = 1`
-`>>> while (i <= 10):`
-`	print(i)`
-`	i = i+1`
+`i = 1
+>>> while (i <= 10):
+	print(i)
+	i = i+1`
 Ekran çıktısı: 
 _1_
 _2_
