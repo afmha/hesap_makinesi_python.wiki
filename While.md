@@ -33,3 +33,5 @@ Bu aşamada i değeri 11'e kadar 10'dan küçük veya eşit olduğu için while 
 >  		print(exit())
 >  	else:
 >  		print("Böyle bir seçenek yok.")
+
+Not: Github Wiki sistemine daha alışamadım. Kodlardaki girintiler kaydı özür dilerim. :-(
